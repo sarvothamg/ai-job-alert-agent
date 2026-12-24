@@ -1,0 +1,40 @@
+{
+  "today": "2026-01-15",
+  "skills": [
+    "Python",
+    "Ansible",
+    "Terraform"
+  ],
+  "jobs": [
+    {
+      "id": "job-001",
+      "title": "Fictional Platform Engineer",
+      "posted": "2026-01-14",
+      "skills": [
+        "Python",
+        "Terraform",
+        "Kubernetes"
+      ],
+      "eligibility": "unknown"
+    },
+    {
+      "id": "job-002",
+      "title": "Fictional Automation Engineer",
+      "posted": "2026-01-15",
+      "skills": [
+        "Python",
+        "Ansible"
+      ],
+      "eligibility": "confirmed"
+    },
+    {
+      "id": "job-003",
+      "title": "Fictional Older Role",
+      "posted": "2026-01-01",
+      "skills": [
+        "Python"
+      ],
+      "eligibility": "confirmed"
+    }
+  ]
+}
